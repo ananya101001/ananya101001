@@ -2,11 +2,11 @@
 
 MS Software Engineering @ SJSU · AWS Certified Solutions Architect · Open to full-time SWE roles
 
-- 🎓 Finishing my Master's in Software Engineering at San Jose State University (GPA: 3.82)
+- 🎓 Recently graduated in Software Engineering at San Jose State University (GPA: 3.754)
 - ⚙️ Building things at the intersection of backend systems, cloud infra, and applied AI
 - 💼 Previously a Software Development Engineer at 7EDGE — shipped production features in React Native and Python
 - 🤖 Lately focused on LLM agents, RAG pipelines, and multi-agent orchestration
-- 📍 Based in San Jose, CA
+- 📍 Based in Sunnyvale, CA
 
 ---
 
