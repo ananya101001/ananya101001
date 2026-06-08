@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Ananya 👋
 
-<!--
-**ananya101001/ananya101001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MS Software Engineering @ SJSU · AWS Certified Solutions Architect · Open to full-time SWE roles
 
-Here are some ideas to get you started:
+- 🎓 Finishing my Master's in Software Engineering at San Jose State University (GPA: 3.82)
+- ⚙️ Building things at the intersection of backend systems, cloud infra, and applied AI
+- 💼 Previously a Software Development Engineer at 7EDGE — shipped production features in React Native and Python
+- 🤖 Lately focused on LLM agents, RAG pipelines, and multi-agent orchestration
+- 📍 Based in San Jose, CA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Tech Stack
+
+**Languages**
+`Python` `JavaScript` `Java` `Kotlin` `SQL` `Go`
+
+**Backend & Infra**
+`FastAPI` `Django` `Node.js` `AWS` `Docker` `Kubernetes` `Terraform` `Kafka`
+
+**GenAI & ML**
+`LangChain` `LangGraph` `LlamaIndex` `OpenAI API` `PyTorch` `RAG`
+
+**Databases & Cloud**
+`PostgreSQL` `MongoDB` `DynamoDB` `Redis` `ClickHouse` `GCP`
+
+**Mobile & Tooling**
+`React Native` `Android (Kotlin)` `Git` `Grafana` `Jenkins`
+
+---
+
+## Featured Projects
+
+- 🛡️ **[IaC Review Pipeline](https://github.com/ananya101001)** — 5 parallel LLM agents reviewing Terraform files for security, cost & architecture issues in under 60s, grounded via RAG on AWS docs
+- 📊 **[Log Analytics Platform](https://github.com/ananya101001/log-analytics-platform)** — end-to-end pipeline ingesting 1M+ daily events via Kafka into ClickHouse, deployed on GCP Cloud Run
+- 😊 **[Moodify](https://github.com/ananya101001)** — Android mood tracker with on-device TFLite sentiment analysis, Firebase auth, and Firestore
+
+---
+
+Feel free to explore my repos or reach out — always happy to talk about backend systems, AI infra, or anything you're building.
+
+📫 [LinkedIn](https://www.linkedin.com/in/ananya-shetty-29may/) · [Portfolio](https://ananya101001.github.io/)
