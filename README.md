@@ -39,4 +39,4 @@ MS Software Engineering @ SJSU · AWS Certified Solutions Architect · Open to f
 
 Feel free to explore my repos or reach out — always happy to talk about backend systems, AI infra, or anything you're building.
 
-📫 [LinkedIn](https://www.linkedin.com/in/ananya-shetty-29may/) · [Portfolio](https://ananya101001.github.io/)
+📫 [LinkedIn](https://www.linkedin.com/in/ananya-shetty-29may/) · [Portfolio](https://ananya-shetty-portfolio.vercel.app/)
